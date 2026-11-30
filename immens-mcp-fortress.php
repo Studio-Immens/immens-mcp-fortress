@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Immens MCP Fortress — AI-Powered WordPress Manager for Claude, ChatGPT, Gemini & Cursor
  * Description: Let AI manage your WordPress site. Connect Claude, ChatGPT, Gemini or Cursor to create content, manage media, and control settings — securely, no developer needed.
- * Version:     1.3.11
+ * Version:     1.3.12
  * Author:      Studio Immens
  * Author URI:  https://studioimmens.com
  * License:     GPL-2.0-or-later
