@@ -1,4 +1,4 @@
-.git
+﻿.git
 .github
 .gitignore
 .gitattributes
@@ -14,3 +14,11 @@ Thumbs.db
 icon-128x128.png
 icon-256x256.png
 clawhub
+
+# --- Esclusioni di distribuzione (aggiunte automaticamente) ---
+# Impediscono che documentazione interna e file di sviluppo finiscano
+# nello zip scaricato dai clienti. Vedi tools/dist/README.md
+.superpowers
+docs
+*.bak
+*.po
